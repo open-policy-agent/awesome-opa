@@ -421,6 +421,7 @@ A curated list of [awesome](https://github.com/sindresorhus/awesome) Open Policy
 - [Spacelift](https://spacelift.io/): Flexible management platform for Infrastructure as Code, backed by OPA
 - [env0](https://www.env0.com): Infrastructure as Code automation platform, with OPA extensibility.
 - [Scanara](https://scanara.io/en/) - EU AI Act scanner for GitHub repositories. OPA evaluates repository documentation against a Rego policy bundle generated from the Regulation text.
+- [PolicyCortex](https://policycortex.com/) - Cloud compliance and continuous ATO platform (NIST SP 800-53 and 800-171, CMMC) using an OPA policy evaluation engine for governance checks and exporting offline-verifiable SHA3-256 evidence packages (Proof of State, Proof of Change, Proof of Agency).
 
 ## Contributing
 
