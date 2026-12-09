@@ -257,6 +257,7 @@ A curated list of [awesome](https://github.com/sindresorhus/awesome) Open Policy
 - [Alluxio](https://www.alluxio.io/) - Alluxio is a data orchestration tool which allows [delegating access control decisions to OPA](https://docs.alluxio.io/ee/user/2.10.0/en/security/OpenPolicyAgent-Integration.html)
 - [Trino OPA Authorizer](https://github.com/stackabletech/trino-opa-authorizer/) - Plugin for Trino that allows using OPA for authorization
 - [OPA SpiceDB](https://github.com/umbrellaassociates/opa-spicedb) - OPA integration with Authzed SpiceDB that allows to use ReBAC in policies for authorization
+- [Mode VC Radar MCP](https://modevc.com/api/mcp) - Read-only venture capital & AI market research MCP server (39 empirical AI charts, 3,650 VC firms, SEC Form D filings, and 18 founder financial calculators; free Streamable HTTP at https://modevc.com/api/mcp).
 
 ### Datasource Integrations Blogs and Articles
 
