@@ -351,6 +351,7 @@ A curated list of [awesome](https://github.com/sindresorhus/awesome) Open Policy
 - [Regoround](https://gitlab.com/sencillodev/regoround) - A Rego playground that you can run locally. It allows you to load a custom bundle into the playground. URLs are safe to share, the URL parameters are built from the code itself and so cannot be guessed. A live version with the example bundle in the repo is at https://regoround.fly.dev
 - [mcp-opa-authz](https://github.com/dyokto/mcp-opa-authz) - MCP server that lets an AI agent evaluate Rego in-process with the OPA Go library, in a sandbox with `http.send`, `net.lookup_ip_addr` and `opa.runtime` compiled out, and that reports undefined results separately from `false`. It can also query an OpenID AuthZEN 1.0 PDP.
 - [OPA MCP](https://github.com/OrygnsCode/opa-mcp-server) - MCP server that gives an AI assistant the OPA CLI, Regal and Conftest as tools: evaluate, test, lint and debug Rego, explain decisions and check configs, with OPA bundled in the npm package.
+- [Raivana](https://github.com/michaelcgood/raivana) - Compiles plain-English access policies to Rego v1 that passes `opa check --strict` and Regal, tests the generated Rego against `opa eval` alongside its own evaluator, and serves an OpenID AuthZEN 1.0 decision point for MCP tool calls whose `--engine rego` mode decides every call with `opa eval`.
 
 ## Other Usecases
 
