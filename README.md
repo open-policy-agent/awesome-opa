@@ -359,6 +359,7 @@ A curated list of [awesome](https://github.com/sindresorhus/awesome) Open Policy
 - [ScubaGear](https://github.com/cisagov/ScubaGear/) - Using Rego policies to assess the security posture of M365 tenants, by CISA
 - [Reposaur](https://github.com/reposaur/reposaur) - Audit, verify and report on development platforms (GitHub and others) easily with pre-defined and/or custom policies.
 - [backstage-opa-plugins](https://github.com/Parsifal-M/backstage-opa-plugins) - Plugins for integrating OPA with [Backstage](https://backstage.io/), including OPA-based authorisation.
+- [Talon](https://github.com/dativo-io/talon) - Self-hosted control plane for company AI use. Embeds OPA as a Go library and evaluates LLM requests, tool access and cost limits against Rego policies ([how it uses OPA](https://github.com/dativo-io/talon/blob/main/docs/explanation/what-talon-does-to-your-request.md))
 
 ## Fun and Quirky
 
