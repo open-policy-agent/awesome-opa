@@ -257,6 +257,7 @@ A curated list of [awesome](https://github.com/sindresorhus/awesome) Open Policy
 - [Alluxio](https://www.alluxio.io/) - Alluxio is a data orchestration tool which allows [delegating access control decisions to OPA](https://docs.alluxio.io/ee/user/2.10.0/en/security/OpenPolicyAgent-Integration.html)
 - [Trino OPA Authorizer](https://github.com/stackabletech/trino-opa-authorizer/) - Plugin for Trino that allows using OPA for authorization
 - [OPA SpiceDB](https://github.com/umbrellaassociates/opa-spicedb) - OPA integration with Authzed SpiceDB that allows to use ReBAC in policies for authorization
+- [QueryFlux](https://github.com/lakeops-org/queryflux) - SQL proxy for Trino, ClickHouse, StarRocks and other engines that [asks OPA on each query](https://queryflux.dev/docs/access-control/opa) whether to allow it and which row filters and column masks to apply
 
 ### Datasource Integrations Blogs and Articles
 
